@@ -1,4 +1,4 @@
-# Membuat runnable JAR: release/FitzoneGym.jar
+# Script build: membuat runnable JAR release/FitzoneGym.jar
 # Jalankan dari folder proyek:  powershell -ExecutionPolicy Bypass -File build-jar.ps1
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
