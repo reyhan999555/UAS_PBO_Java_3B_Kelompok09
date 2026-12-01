@@ -146,8 +146,7 @@ FITZONE_GYM/
 │   ├── FIX_PEMBAYARAN_MIGRATION.sql   # Riwayat: tabel harga paket REGULAR/VIP
 │   └── MIGRASI_NONAKTIF_ANGGOTA.sql   # Riwayat: menambah status NONAKTIF
 ├── docs/
-│   ├── Laporan_UAS_PBO_FITZONE_GYM_Kelas3B.pdf   # Laporan akhir
-│   ├── Laporan_UAS_PBO_FITZONE_GYM_Kelas3B.docx  # Versi Word (bisa diedit)
+│   ├── Laporan-UAS-PBO-3B-Kelompok 9.pdf         # Laporan akhir
 │   ├── class-diagram.jpg              # Class diagram
 │   ├── images/                        # Gambar kode, GUI, dan bukti pengujian
 │   └── screenshots/                   # Screenshot untuk README
@@ -391,7 +390,7 @@ java -cp "bin;lib/*" Main
 
 ## 📄 Laporan & Pengujian
 
-- 📘 **Laporan akhir:** [docs/Laporan_UAS_PBO_FITZONE_GYM_Kelas3B.pdf](docs/Laporan_UAS_PBO_FITZONE_GYM_Kelas3B.pdf)
+- 📘 **Laporan akhir:** [docs/Laporan-UAS-PBO-3B-Kelompok 9.pdf](docs/Laporan-UAS-PBO-3B-Kelompok%209.pdf)
 - 🧭 **Class diagram:** [docs/class-diagram.jpg](docs/class-diagram.jpg)
 - ✅ **Black-Box Testing:** 21 skenario CRUD (Login, Anggota, Booking, Pembayaran, Presensi). **21/21 berhasil.** Bukti screenshot ada di `docs/images/testing/`.
 
